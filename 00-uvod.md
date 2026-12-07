@@ -105,7 +105,6 @@ Přílohy samy povinnosti nezakládají; jejich hodnoty a postupy se uplatní pr
 >
 > - k) minimální požadavky na obsah školení zaměstnance při práci, která je nebo může být zdrojem expozice azbestu nebo prachu z materiálu obsahujícího azbest.
 
-
 ## Struktura komentáře
 
 Nařízení má v místním znění **65 paragrafových jednotek** (§ 1 až § 57 včetně vložených paragrafů s písmenným označením, bez zrušených § 40 a § 43) a **9 příloh** (č. 1 až 5 a 7 až 10; příloha č. 6 je zrušena). Komentář je členěn do devíti kapitol:
